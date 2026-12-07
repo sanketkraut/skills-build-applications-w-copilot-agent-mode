@@ -36,7 +36,7 @@ Record your plan here before editing code.
 - Activity tracking approach: Validate ObjectIds and existing references, compute `points` from `minutes`, set `occurredAt`, and return deliberate 4xx errors for invalid input.
 - Team management approach: Require a name and mascot, default members to an empty array, and synchronize valid member IDs with their team.
 - Leaderboard approach: Aggregate activity points by team, sort totals from highest to lowest, and assign one-based ranks.
-- Workout suggestions approach: Match the seeded user by email, infer focus from recent activity or fitness goal, and explain the first recommendation with a reason.
+- Workout suggestions approach: Match the seeded user by email, infer focus from recent activity or fitness goal, and explain the first recommendation with reason.
 
 ## Test plan
 
